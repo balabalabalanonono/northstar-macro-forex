@@ -72,7 +72,7 @@ node node/bot.mjs
 
 **Keep the state file.** `STATE_PATH` defaults to `./bot-state.json` relative to the working directory. Use one process per account, a persistent writable directory and the same path across restarts. Each `mf1.<commit8>.<n>` ID is reserved by atomic file replacement before submission. Failed orders can leave gaps. Never delete, roll back or share the file while trading. Don't commit runtime state or credentials.
 
-The offline grading sandbox has `env_secrets: false`. `main.ts` and `main.py` only copy `PREDICTED.json` to `/output/PREDICTED.json`. The Python starter does not run Northstar Macro.
+The offline grading sandbox has `env_secrets: false`. Its only entrypoint, `main.ts`, copies `PREDICTED.json` to `/output/PREDICTED.json`. The Python starter does not run Northstar Macro.
 
 ## Scoring
 
